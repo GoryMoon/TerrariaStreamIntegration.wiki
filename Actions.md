@@ -97,7 +97,7 @@ Toggles a buff
 `id` can be found here [Buff ids](https://github.com/GoryMoon/TerrariaStreamIntegration/wiki/Buff-Ids). Default buff is gravity. 
 
 ## Add Buff
-Adds a buff to the player, if the player already have the buff the time is added.
+Adds a buff to the player, if the player already has the buff the time is set to that if it's lower
 ```json
 {
 	"type": "add_buff",
@@ -110,7 +110,7 @@ Adds a buff to the player, if the player already have the buff the time is added
 Gives an item to the player
 ```json
 {
-	"type": "add_buff",
+	"type": "give_item",
 	"id": 2,
 	"amount": "1",
 	"drop": true
