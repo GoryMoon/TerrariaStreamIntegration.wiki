@@ -113,9 +113,12 @@ Gives an item to the player
 	"type": "give_item",
 	"id": 2,
 	"amount": "1",
-	"drop": true
+	"drop": true,
+	"name": ""
 }
 ```
 `id` can be found here [Item ids](https://github.com/GoryMoon/TerrariaStreamIntegration/wiki/Item-ids). Default item is dirt. 
 
 `drop` if the item should be dropped or go directly into the inventory
+
+`name` is optional, if set the items will have a custom name
