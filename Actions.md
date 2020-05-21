@@ -120,6 +120,27 @@ Gives an item to the player
 
 `drop` if the item should be dropped or go directly into the inventory
 
+## Set Time
+Skips the current time to the time in the action
+```json
+{
+	"type": "set_time",
+	"time": 0,
+	"is_day": true
+}
+```
+`time` what time is should be set to. Terraia uses this to set the time during with night or day.
+
+`is_day` if the time should be set to day. Terraria uses this to set if it's night or day.
+
+And example of some times
+|          | `time` | `is_day` |
+|----------|--------|----------|
+| Day      | 0      | `true`   |
+| Noon     | 27000  |  `true`  |
+| Night    | 0      | `false`  |
+| Midnight | 16200  | `false`  |
+
 ## Drop Bombs
 Drops bombs on the player position. Picks random ones from the supplied list if more then one
 ```json
