@@ -168,4 +168,3 @@ Drops bombs on the player position. Picks random ones from the supplied list if 
 | 32 | MiniNukeGrenadeI   |
 | 33 | MiniNukeGrenadeII  |
 | 34 | DryGrenade         |
-| 35 | DynamiteKitten     |
