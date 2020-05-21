@@ -119,3 +119,53 @@ Gives an item to the player
 `id` can be found here [Item ids](https://github.com/GoryMoon/TerrariaStreamIntegration/wiki/Item-ids). Default item is dirt. 
 
 `drop` if the item should be dropped or go directly into the inventory
+
+## Drop Bombs
+Drops bombs on the player position. Picks random ones from the supplied list if more then one
+```json
+{
+	"type": "drop_bombs",
+	"amount": 1,
+	"damage": 60,
+	"types": [20, 26]
+}
+```
+### `id`
+| ID | Name               |
+|----|--------------------|
+| 1  | Bomb               |
+| 2  | StickyBomb         |
+| 3  | HappyBomb          |
+| 4  | BombSkeletronPrime |
+| 5  | SmokeBomb          |
+| 6  | BouncyBomb         |
+| 7  | BombFish           |
+| 8  | SantaBombs         |
+| 9  | DD2GoblinBomb      |
+| 10 | ScarabBomb         |
+| 11 | WetBomb            |
+| 12 | LavaBomb           |
+| 13 | HoneyBomb          |
+| 14 | DryBomb            |
+| 15 | DirtBomb           |
+| 16 | DirtStickyBomb     |
+| 17 | Dynamite           |
+| 18 | StickyDynamite     |
+| 19 | BouncyDynamite,    |
+| 20 | Grenade            |
+| 21 | GrenadeI           |
+| 22 | GrenadeII          |
+| 23 | GrenadeIII         |
+| 24 | GrenadeIV          |
+| 25 | StickyGrenade      |
+| 26 | BouncyGrenade      |
+| 27 | PartyGirlGrenade,  |
+| 28 | ClusterGrenadeI    |
+| 29 | ClusterGrenadeII   |
+| 30 | WetGrenade         |
+| 31 | LavaGrenade        |
+| 32 | HoneyGrenade       |
+| 33 | MiniNukeGrenadeI   |
+| 34 | MiniNukeGrenadeII  |
+| 35 | DryGrenade         |
+| 36 | DynamiteKitten     |
