@@ -131,6 +131,10 @@ Drops bombs on the player position. Picks random ones from the supplied list if 
 	"types": [19, 24]
 }
 ```
+`types` a list of ids to pick from, to only spawn one type add only one to the list
+
+`radius` the area around the player to spawn the bombs in
+
 ### `id`
 | ID | Name               |
 |----|--------------------|
