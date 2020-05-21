@@ -164,7 +164,7 @@ Drops bombs on the player position. Picks random ones from the supplied list if 
 | 23 | GrenadeIV          |
 | 24 | StickyGrenade      |
 | 25 | BouncyGrenade      |
-| 26 | PartyGirlGrenade,  |
+| 26 | PartyGirlGrenade   |
 | 27 | ClusterGrenadeI    |
 | 28 | ClusterGrenadeII   |
 | 29 | WetGrenade         |
