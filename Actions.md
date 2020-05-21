@@ -127,7 +127,8 @@ Drops bombs on the player position. Picks random ones from the supplied list if 
 	"type": "drop_bombs",
 	"amount": 1,
 	"damage": 60,
-	"types": [20, 26]
+	"radius": 100,
+	"types": [19, 24]
 }
 ```
 ### `id`
