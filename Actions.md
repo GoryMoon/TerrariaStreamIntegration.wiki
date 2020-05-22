@@ -158,7 +158,7 @@ And example of some times
 Switches the location of two players
 ```json
 {
-	"type": "drop_bombs",
+	"type": "switch_location",
 	"target": "self",
 	"other": "random"
 }
