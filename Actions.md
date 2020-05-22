@@ -156,6 +156,17 @@ Drops bombs on the player position. Picks random ones from the supplied list if 
 
 `radius` the area around the player to spawn the bombs in
 
+## Switch Location
+Switches the location of two players
+```json
+{
+	"type": "drop_bombs",
+	"target": "self",
+	"other": "random"
+}
+```
+`other` either "random" or a name of a player
+
 ### `id`
 | ID | Name               |
 |----|--------------------|
