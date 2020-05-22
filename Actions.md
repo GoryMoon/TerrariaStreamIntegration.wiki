@@ -3,7 +3,12 @@ The options for the actions and the defaults can be found below.
 
 All actions that have numbers as a string support the use of calculation from the event data.
 
+All actions have the `"target": "self"` property, it can be `"self"`, `"random"` or any player name.
+Some actions require the client to have the mod, those are marked below.
+
 ## Heal Player
+_**Require client**_
+
 Heals the player with the amount specified, 0 = full heal, negative value removes health
 ```json
 {
@@ -13,6 +18,8 @@ Heals the player with the amount specified, 0 = full heal, negative value remove
 ```
 
 ## Fill Mana
+_**Require client**_
+
 Fills the players mana with the amount specified, 0 = full refill, negative value removes mana
 ```json
 {
@@ -22,6 +29,8 @@ Fills the players mana with the amount specified, 0 = full refill, negative valu
 ```
 
 ## Drop Held Item
+_**Require client**_
+
 Drops the currently held item
 
 ```json
@@ -84,6 +93,8 @@ Spawns an NPC close to the player with the name of the person running the event
 `id` can be found here [NPC ids](https://github.com/GoryMoon/TerrariaStreamIntegration/wiki/NPC-Ids). Default npc is a zombie.
 
 ## Toggle Buff
+_**Require client**_
+
 Toggles a buff
 ```json
 {
@@ -97,6 +108,8 @@ Toggles a buff
 `id` can be found here [Buff ids](https://github.com/GoryMoon/TerrariaStreamIntegration/wiki/Buff-Ids). Default buff is gravity. 
 
 ## Add Buff
+_**Require client**_
+
 Adds a buff to the player, if the player already has the buff the time is set to that if it's lower
 ```json
 {
@@ -141,6 +154,18 @@ And example of some times
 | Night    | 0      | `false`  |
 | Midnight | 16200  | `false`  |
 
+## Switch Location
+Switches the location of two players
+```json
+{
+	"type": "drop_bombs",
+	"target": "self",
+	"other": "random"
+}
+```
+`target` info is found at the top of the page
+`other` either "random" or a name of a player
+
 ## Drop Bombs
 Drops bombs on the player position. Picks random ones from the supplied list if more then one
 ```json
@@ -155,17 +180,6 @@ Drops bombs on the player position. Picks random ones from the supplied list if 
 `types` a list of ids to pick from, to only spawn one type add only one to the list
 
 `radius` the area around the player to spawn the bombs in
-
-## Switch Location
-Switches the location of two players
-```json
-{
-	"type": "drop_bombs",
-	"target": "self",
-	"other": "random"
-}
-```
-`other` either "random" or a name of a player
 
 ### `id`
 | ID | Name               |
