@@ -154,6 +154,15 @@ And example of some times
 | Night    | 0      | `false`  |
 | Midnight | 16200  | `false`  |
 
+## Launch Firework
+Launches a firework from the players location
+```json
+{
+	"type": "launch_firework",
+	"amount": "1"
+}
+```
+
 ## Switch Location
 Switches the location of two players
 ```json
