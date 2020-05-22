@@ -155,7 +155,7 @@ And example of some times
 | Midnight | 16200  | `false`  |
 
 ## Launch Firework
-Launches a firework from the players location
+Launches a firework from the player location
 ```json
 {
 	"type": "launch_firework",
