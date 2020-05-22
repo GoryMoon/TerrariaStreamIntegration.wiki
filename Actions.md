@@ -160,11 +160,25 @@ Switches the location of two players
 {
 	"type": "switch_location",
 	"target": "self",
-	"other": "random"
+	"other": "random",
+	"style": 0
 }
 ```
 `target` info is found at the top of the page
 `other` either "random" or a name of a player
+| Name                     | `style` |
+|--------------------------|---------|
+| TeleporterTile           | 0       |
+| RodOfDiscord             | 1       |
+| TeleportationPotion      | 2       |
+| RecallPotion             | 3       |
+| Portal                   | 4       |
+| MagicConch               | 5       |
+| DebugTeleport (no style) | 6       |
+| DemonConch               | 7       |
+| PotionOfReturn           | 8       |
+| TeleportationPylon       | 9       |
+| QueenSlimeHook           | 10      |
 
 ## Drop Bombs
 Drops bombs on the player position. Picks random ones from the supplied list if more then one
