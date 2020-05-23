@@ -87,7 +87,8 @@ Spawns an NPC close to the player with the name of the person running the event
 ```json
 {
 	"type": "spawn_npc",
-	"id": 3
+	"id": 3,
+	"amount": "1"
 }
 ```
 `id` can be found here [NPC ids](https://github.com/GoryMoon/TerrariaStreamIntegration/wiki/NPC-Ids). Default npc is a zombie.
@@ -194,8 +195,8 @@ Drops bombs on the player position. Picks random ones from the supplied list if 
 ```json
 {
 	"type": "drop_bombs",
-	"amount": 1,
-	"damage": 60,
+	"amount": "1",
+	"damage": "60",
 	"radius": 100,
 	"types": [19, 24]
 }
