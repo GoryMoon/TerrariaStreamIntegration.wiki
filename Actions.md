@@ -59,10 +59,18 @@ Drops stars from above the player
 
 
 ## Start BloodMoon
-Starts the BloodMoon and sets the time to night
+Starts the BloodMoon and sets the time to night, queues if one is already running
 ```json
 {
 	"type": "start_blood_moon"
+}
+```
+
+## Start Eclipse
+Starts the Eclipse and sets the time to day, queues if one is already running
+```json
+{
+	"type": "start_eclipse"
 }
 ```
 
